@@ -45,6 +45,7 @@ If you find this survey or repository useful in your research, please cite our p
 
 ## 📚 Contents
 
+- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril): Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops
 - [🔥 News](#-news)
 - [📚 Contents](#-contents)
   - [Papers](#papers) — 🌿 Ecological Monitoring · 🚨 Emergency Response · ⛏️ Geological Exploration · 🌊 Marine Supervision · 🌾 Precision Agriculture · 🏙️ Urban Governance · 🧩 Others
