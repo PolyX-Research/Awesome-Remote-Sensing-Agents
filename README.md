@@ -794,6 +794,7 @@ Training and evaluating remote sensing agents requires resources that go beyond 
 | | [GIS Copilot](https://github.com/Teakinboyewa/SpatialAnalysisAgent) | Agent-assisted GIS decisions | 110 tasks |
 | | [Earth Bench](https://opendatalab.github.io/Earth-Agent/) | Agent-based Earth Observation Analysis | 248 tasks |
 | | [OpenEarth-Bench](https://arxiv.org/abs/2603.22148) | Open-environment full-pipeline EO | 596 cases / 7 domains |
+| | [GeoNatureAgent Benchmark](https://github.com/gabrielireland/GeoNatureAgent_Benchmark) | Nature and land questions with real map tools, abstention when data cannot answer | 103 tasks |
 </details>
 
 
